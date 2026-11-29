@@ -1,67 +1,58 @@
 # Project One Storyboard | Text-Based Adventure Game
 
-> Complete the `TODO:` prompts using your own game idea. This file is a graded
-> Project One deliverable and later becomes a reference for Project Two.
-
 ## Theme and Storyline
 
 **Theme:**
 
-TODO: Name and briefly describe your game's theme.
+Space Station Escape
 
 **Storyline:**
 
-TODO: In one short paragraph, explain the setting, the player's goal, the items
-the player must gather, and the threat created by the villain.
+You are a scientist trapped aboard a damaged space station after a failed experiment opened a dangerous dimensional rift. To escape safely, you must travel through different sections of the station and collect six critical components needed to power the escape shuttle. A hostile alien creature known as the Rift Stalker has entered the station and is hunting for survivors. Collect all six items before encountering the alien to win the game.
 
 ## Rooms
 
-Project One requires a minimum of eight rooms.
-
-1. TODO: Start room
-2. TODO: Room
-3. TODO: Room
-4. TODO: Room
-5. TODO: Room
-6. TODO: Room
-7. TODO: Room
-8. TODO: Villain room
-
-Add more rooms if your design needs them.
+- Airlock (Start Room)
+- Engineering Bay
+- Research Lab
+- Medical Center
+- Communications Room
+- Storage Room
+- Crew Quarters
+- Escape Shuttle Bay
+- Alien Nest (Villain Room)
 
 ## Items
 
-With the minimum eight-room design, Project One requires at least six items.
-Every room except the start room and villain room must contain one item.
-
-1. TODO: Item
-2. TODO: Item
-3. TODO: Item
-4. TODO: Item
-5. TODO: Item
-6. TODO: Item
-
-If you add rooms beyond the minimum, add an item for every additional room
-except the start room and villain room.
+- Power Cell
+- Navigation Chip
+- Med Kit
+- Communication Relay
+- Oxygen Tank
+- Access Card
 
 ## Villain
 
-TODO: Identify and briefly describe the villain.
+Rift Stalker
 
-## Storyboard and Map Check
+## Room and Item Locations
 
-Before submitting, compare this storyboard with `game_map.drawio`.
+| Room | Item |
+|------|------|
+| Airlock (Start Room) | None |
+| Engineering Bay | Power Cell |
+| Research Lab | Navigation Chip |
+| Medical Center | Med Kit |
+| Communications Room | Communication Relay |
+| Storage Room | Oxygen Tank |
+| Crew Quarters | Access Card |
+| Escape Shuttle Bay | None |
+| Alien Nest (Villain Room) | None |
 
-* [ ] I included eight (8) rooms.
-* [ ] I included six (6) collectable items.
-* [ ] The start room has no item.
-* [ ] The villain room has no item.
-* [ ] Every room except the start room and villain room contains one item.
-* [ ] Room, item, and villain names match my map.
-* [ ] The map allows the player to collect all required items before the
-  villain is encountered.
+## Winning Condition
 
-## Project Two Handoff
+The player wins the game by collecting all six items and avoiding the Rift Stalker until all items have been gathered. Once the player has all items, they can safely proceed to the final area and complete the mission.
 
-Keep this file after Project One. In Module Seven, use these names and design
-choices when building the final room/item dictionary and player-facing output.
+## Losing Condition
+
+If the player enters the Alien Nest before collecting all six items, the Rift Stalker captures them and the game is over.
