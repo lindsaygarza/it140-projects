@@ -1,25 +1,26 @@
 # Project One Move-Between-Rooms Pseudocode
-#
-# Graded checkpoint: Module Five Project One
-# Later use: conceptual support for M6; movement design for M7
-#
-# Review the course-provided movement flowchart before completing this file.
-# Write pseudocode, not Python code. Use clear indentation and course-appropriate
-# keywords such as INPUT, OUTPUT, IF, ELSE, WHILE, SET, or similar terms.
 
-# TODO 1: Identify the information the movement process needs.
-# Consider the player's current room and movement command.
+SET current_room = player's current room
 
-# TODO 2: Prompt for and receive the player's movement command.
+WHILE game is not over
 
-# TODO 3: Validate whether the requested movement is possible from the
-# current room. Show the decision clearly.
+    OUTPUT current room
 
-# TODO 4: Describe what happens when the movement command is valid.
-# Include the room update and player output.
+    PROMPT player to enter north, south, east, or west
 
-# TODO 5: Describe what happens when the movement command is invalid.
-# Include the output the player should receive.
+    INPUT movement_command
 
-# TODO 6: Show how movement fits into repeated gameplay.
-# The final game continues accepting commands until a required ending occurs.
+    IF movement_command is a valid direction
+        AND direction exists from current_room
+
+        UPDATE current_room to the connected room
+
+        OUTPUT "You moved to" current_room
+
+    ELSE
+
+        OUTPUT "You cannot go that way."
+
+    END IF
+
+END WHILE
